@@ -13,11 +13,4 @@ I work on the decision-making process in complex systems, from the math to the p
 - **Build decision support.** Digital twins that answer what now, what if and what next, and AI agents that let people work with those models in plain language.
 - **Collaborative engineering.** Game theory, simulation and behavioral experiments to design collaborative systems that stay robust.
 
-## Public repositories
-
-- [inventory-health-copilot](https://github.com/Mobinzarreh/inventory-health-copilot): a planning copilot for a multi-echelon service-parts network, with an AI agent that answers planners in plain English.
-- [flood-irrigation-strategic-design](https://github.com/Mobinzarreh/flood-irrigation-strategic-design): reproduction code for Zarreh and Grogan (2025), Water Resources Management: flood irrigation as a stag hunt, with agent-based validation.
-- [trust-stag-hunt-simulation](https://github.com/Mobinzarreh/trust-stag-hunt-simulation): simulation of trust in the stag hunt game.
-- [stratdyn](https://github.com/Mobinzarreh/stratdyn): my fork of the lab's code for strategic dynamics research.
-
 Contact: mzarreh@asu.edu
